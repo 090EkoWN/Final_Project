@@ -1,7 +1,7 @@
 # Final Project IPSD: Platform Data Gempa
 
 - Repositori: https://github.com/090EkoWN/Final_Project
-- Dashboard: (isi URL Streamlit setelah deploy)
+- Dashboard: https://finalproject31122026.streamlit.app
 
 ## Menjalankan dashboard
 1. `pip install -r requirements.txt`
